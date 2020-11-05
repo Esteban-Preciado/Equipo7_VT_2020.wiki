@@ -80,3 +80,48 @@ Se adelantaran acciones especiales y dedicadas es estas zonas, pues el increment
 </td>
 </tr>
 </table>
+
+# Validación con 5 Usuarios 
+Mis compañeros de grupo y yo tomamos 5 personas para hacerles una pequeña encuesta sobre el proyecto que llevamos en curso y estas fueron sus respuestas
+<table>
+<tr> 
+   <td>Nombre Usuario</td>
+   <td>Cargo</td>
+   <td>Firma</td>
+   <td>¿Porque es importante y útil la idea del proyecto?</td>
+   <td> ¿Cual es su publico objetivo?</td>
+<tr>
+   <td>Selena Gómez Hincapié</td>
+   <td> Estudiante adolescente</td>
+    <td>Selena Gómez </td>
+     <td>Pienso que la idea que se tiene es muy buena ya que muchas amigas mías que tenia de pequeña hoy pasan por esa situación y no tenían idea de como ser madre a los 15 años, por eso pienso que es necesario que los otros adolescentes piensen en un futuro y piensen ayudar a quelas personas   </td>
+    <td> En mi opinión lo utilizaría mas que todo en los colegios ya que la mayoría de casos ocurren en las instituciones </td>
+</tr>
+<tr>
+<td>Cristian Camilo Hinestroza Córdoba</td>
+<td>Estudiante y adolescente</td>
+<td>Cristian.H</td>
+<td>Es muy buena la idea ya que estos ayudaría a muchas personas con falta de información y con ganas de salir adelante mediante las indicaciones y consejos que dará esta pagina y de esta forma poder resolver estos problemas  </td>
+<td>También lo utilizaría en los colegios, mas que todo en bachillerato  </td>
+</tr> 
+<tr>  
+<td>Kevin Romero Bedoya </td>
+<td>Estudiante y adolescente </td>
+<td> Kevin Romero </td>
+<td>Me parece que es una buena pagina ya que nos esta ayudan a tener mas conocimiento sobre el embarazo a temprana edad, a utilizar bien los métodos anticonceptivos y para estar informados sobre que puede pasar sobre el embarazo</td>
+<td>También lo utilizaría en bachillerato </td>
+</tr>
+<tr>
+<td>Yader Adrian Betancur R </td>
+<td>Estudiante y adolescente</td>
+<td>Yader Betancur</td>
+<td>La verdad creo que la idea es muy buena ya que donde vivo veo muchas amigas las cuales ya son madres y estan embarazadas, creo que la pagina seria un apoyo pero tiene que saberla distribuir he encontrar muy buena información  </td>
+<td>Al igual que mis compañeros también lo utilizaría en los colegios   </td>
+</tr>
+<tr>
+<td>Anderson Esteban Betancur Rúa </td>
+<td>Asesor de Velez</td>
+<td>Esteban Betancur Rúa</td>
+<td>Para mi no es una mala idea, es una idea que puede generar cambio para bien ya que la próxima generación es la que puede empezar a generar cambios desde ya y no esperar que la vida sea rutinaria y que se vaya dañando desde ya. Pienso que tienen grades ventajas ya que la tecnología avanza cada día más y eso puede ser una fuerte apoyo para estos proyectos en curso </td>
+<td>No seria mala idea poder llevar esta idea a los colegios donde también se ve muy frecuente los casos de bullying </td>
+</table>
