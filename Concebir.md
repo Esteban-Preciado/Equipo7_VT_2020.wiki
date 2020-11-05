@@ -25,3 +25,58 @@ Se adelantaran acciones especiales y dedicadas es estas zonas, pues el increment
 </tr>
 
 </table>
+
+# Visión 
+<table>
+<tr>
+  <td colspan=4>Visión</td>
+ 
+</tr>
+<td colspan=4>Nos gustaría ver en un futuro que el porcentaje de los los embarazos prematuros disminuyan a poco mas del 15% y que los padres de familia puedan aprender y enseñar lo aprendido a otras personas con la misma situación, La visión que tenemos como equipo es poder crear o generar conciencia en los adolescentes tanto en los hombres, como en las mujeres y poder empezar a generar un mejor futuro para nosotros.     </td>
+
+<tr>
+<td>Interesados</td>
+<td>Necesidades</td>
+<td>Características</td>
+<td>Beneficios</td>
+</tr>
+<tr>
+
+<td>
+1. Padres: Padres que necesitan consejos para aconsejar a sus hijos en esta situación
+
+
+2. Adolescentes: Jóvenes que pasan por esta situación y buscan información para poder sacar a sus hijos adelantes y no solo tener la opción de abortar 
+ 
+</td>
+
+<td>
+1. Mejorar la forma de pensar en los adolescentes 
+
+2.Poder generar un descenso en los embarazos prematuros 
+
+3.Poder ser un apoyo para los padres que están cruzando esta situación juntos con sus hijos 
+    
+</td>
+<td>
+1.Sera una pagina Web la cual contendrá ideas y consejos tanto como para los adolescentes como para los padres de estos
+
+
+2.Contendra Consejos de prevención de embarazosos a corta edad 
+
+3.Aconsejara a aquellos adolescentes los cuales serán padres a corta edad
+
+4. Tendrá instrucciones de métodos de anticonceptivos tanto como para los hombres, como para las mujeres 
+</td>
+<td>
+1.No será necesario ser mayor de edad para utilizar la pagina 
+
+
+2. Tendrá un fácil manejo y la información será útil y clara  
+
+3. Se podrá ingresar a la pagina desde cualquier dispositivo 
+
+4. Servirá de apoyo a personas que se encuentre en una situación de embarazo prematuro y que no se sienta preparado, de esta forma la pagina podrá aconsejarlo y ayudarlo en lo psicológico para no caer en ideas como el abandono, el aborto o en casos críticos el suicidio 
+</td>
+</tr>
+</table>
