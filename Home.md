@@ -4,3 +4,4 @@
 
 ## Autor
 * Jorge Esteban Preciado Suescún 
+* jhon Edison Lopera Gonzalez 
