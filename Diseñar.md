@@ -1,1 +1,1 @@
-# Proyecto baja fidelidad 
+# Proyecto de baja fidelidad 
