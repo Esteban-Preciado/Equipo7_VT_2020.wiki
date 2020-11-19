@@ -1,5 +1,7 @@
 # Diagrama de espina de pescado
 
+![](https://i.picasion.com/pic90/1328274e56ea12b75846e0df9830fb38.gif)
+
 # Declaración de la situación problema 
 
 Una de cada 5 adolescentes entre 15 y 19 años a estado alguna ves embarazada. De estas el 16% ya son madres y el 4% esta esperando su primer hijo. El 13% de las mujeres menores de 15 años ya a iniciado una vida sexual activa. Las adolescentes embarazadas pueden ser victimas de estimación a nivel familiar, escolar, laboral he incluso religioso, y sufrir desaprobación, rechazo o violácea de genero que puedan hacerlas propensas a experimentar sentimientos de soledad, vergüenza, culpa, baja autoestima y depresión
