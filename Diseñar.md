@@ -1,4 +1,4 @@
-# Proyecto de baja fidelidad 
+# Prototipo de baja fidelidad 
 
 ![](https://i.picasion.com/pic90/904476337395892d8a1ac3f2250a781e.gif)
   
