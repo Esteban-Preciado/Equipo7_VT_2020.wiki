@@ -105,4 +105,63 @@ la cual me podría ayudar </td>
 </tr>
 </table>
 
+#  Flujo de tareas 
+
+1. **Desea hacer cambios en su prototipo de baja o media fidelidad** 
+* De pronto algunos cambios, en las ideas de nuestros aplicativo como el logo y quizás añadir otro medio didáctico
+
+2. **¿Porqué crees que se deben identificar estos elementos antes de modificar?**  
+* Porque son sumamente importantes y necesarios  ya que si no se tiene claro lo que se va a modificar no se puede hacer nada, todo es una base para lograr lo que se desea y para llegar a lograr lo deseado se tiene que ver de diferentes puntos de vista para de esta forma lograr un aplicativo funcional para el usuarios
+
+3. **¿Como evitar pasar por alto las funcionalidades del sistema en la etapa de prototipado?**
+* Estar atento a la documentación y a lo que el usuario requiere, eliminar cosas que no tengan funcionalidad en la pagina, por eso hay que tener muy claro un proceso de documentación para evitar errores en los prototipos y fuera de eso en la pagina final  
+
+
+# Validación con 5 usuarios
+
+<table>
+<tr>
+<td>Nombre de usuario</td>
+<td>Cargo</td>
+<td>Firma</td>
+<td>¿Porqué es importante y útil la idea del proyecto</td>
+<td>¿Cual es su publico objetivo?</td>
+</tr>
+<tr>
+<td>1.Jader lopez </td>
+<td> padre de familia</td>
+<td>Jader L</td>
+<td>Como padre que remos la protecion de nuestros hijos como jovenes esta pagina a porta a que aya un cambio en los jovenes y pueda mejor y disminuir los embarazos a temprana edad </td>
+<td>Pienso que se podría utilizar mucho en las instituciones donde se ve muy reflejado estos casos</td>
+</tr>
+<tr>
+<td>2.Estella Gonzalez</td>
+<td>Madre trabajadora </td>
+<td>Estella G.</td>
+<td>Creo que la idea no es mala, solo que hay que tener en cuenta que el cambio no siempre inicia por unas palabras, muchas veces hay que poner ejemplos o ver los hechos para que se pueda generar un cambio valido. </td>
+<td>Creo que la pagina podría ser para toda aquella persona que quiera obtener la información y en mi caso en las instituciones podría hacer algo ludico y de fácil comprensión</td>
+</tr>
+<tr>
+<td>3. Jhon Lopera </td>
+<td>Padre trabajador</td>
+<td>Jhon Lopera</td>
+<td>que grn idea tienen estos jovenes como poder a yudar a que la nueva generación de jovenes tengan conciencia y pongan empractica su cuidado   </td>
+</tr>
+<tr>
+<td>4. Manuela Rodas  </td>
+<td>Estudiante</td>
+<td>Manuela R.</td>
+<td>Yo creo que la idea no esta nada mal, solo falta unos retoques, aunque es claro que la vida no va a cambiar de un día para otro con una pagina pero la vida es de lucharla y si hace algo de corazón y con ganas se podría generar un gran movimiento que podría llevar a algo bueno  </td>
+<td>Como estudiante creo que se podría como comprender mas la información o el mensaje que se quiere dar de forma ludica o de palabra y la pagina que sea un medio mayor para las personas de afuera </td>
+</tr>
+<tr>
+<td>5.Esteban Caicedo Lopez </td>
+<td>Estudiante </td>
+<td>Esteban Caicedo.</td>
+<td>La idea esta bien planteada tenemos que tomar conciencia de que los jovenes tomamos decisiones que traen grandes consecias grandes este proyecto toma idea y nos ayuda a los jovenes para evitar un caso de estos  </td>
+<td>Creo que el manejo de esta plataforma en una institución podría ser necesaria ya que de esta forma se podría ayudar a los estudiantes a salir de una situación y evitar tener un embarazo a temprana edad  </td>
+</tr>
+</table>
+
+
 
