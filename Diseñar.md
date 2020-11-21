@@ -60,4 +60,49 @@ la cual me podría ayudar </td>
 
 
 
+# Cuadro de Objetos 
+<table>
+<tr>
+<td>Acciones</td>
+<td>Objeto</td>
+<td>Contenido</td>
+<td>Metadatos</td>
+<td>Objeto Relacionado</td>
+</tr>
+<tr>
+<td>Crear,edita,ver,Eliminar</td>
+<td>Cuenta</td>
+<td>Información de cuentas </td>
+<td>Usuario y contraseña</td>
+<td>Sugerencias dirigidas</td>
+</tr>
+<tr>
+<td>Publicar, Registrar, Editar</td>
+<td>Guía</td>
+<td>Información</td>
+<td>Fecha de inicio </td>
+<td>Usuario registrado </td>
+</tr>
+<tr>
+<td>Ver, Publicar, Descargar</td>
+<td>Vídeos y relatos</td>
+<td>Tipos de cuidados </td>
+<td>Fecha de publicación </td>
+<td>Usuarios generales </td>
+</tr>
+<tr>
+<td>Ver y publicar</td>
+<td>Barra informativa</td>
+<td>Fecha de publicación</td>
+<td>Usuarios generales</td>
+</tr>
+<tr>
+<td>Ver</td>
+<td>Guía de navegación </td>
+<td>Uso de la pagina</td>
+<td>Vídeo</td>
+<td>Usuario registrado </td>
+</tr>
+</table>
+
 
